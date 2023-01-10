@@ -1,0 +1,10 @@
+what are the main [kitchen space and design standards](https://www.arch2o.com/10-kitchen-space-rules/)? Everyone loves an island kitchen. This is one of the most common requests when designing a kitchen as people like to gather in common areas. Great for food preparation, serving, and room fixing. However, since the island occupies a huge area, some rules of thumb should be taken into consideration when planning an island.
+
+Some of these dimensions turn out to be much more conservative (read:
+smaller than recommended elsewhere). We build a lot of homes in Seattle, and the floor plans can be tight on small urban lots. So think of the smaller size range as being a size you can live with but still be very comfortable with.If you want an island, 3 feet of counter space instead of the commonly recommended 4 feet We often hear from customers that there is no choice. do not worry! I actually have just under 3 feet of space between the stove and my island, but since we live and cook, it works perfectly for my life. If I had listened to all the wisdom out there, I wouldn't have a kitchen island. So here are some tips for real conversations.
+
+How much space do you need between the counter and the island?
+Must be at least 3 feet, ideally 4 feet or more. I really like her 4'-6" if he has two jobs back to back. With a few exceptions like my house, I've cut the distance down to 2 feet 9 inches. How big is the kitchen island?
+It's all relative. In a very small kitchen, he likes a flexible worktop to help prep, which he can be as small as two square feet. If you can't have a custom swing, there are millions of more affordable ones online.
+
+However, if you want a fully custom island, we recommend at least 3 feet wide and 4 feet long. It seems to be the smallest dimension that makes the island look like an island instead of a cart. Place storage on one side and stool seating on the other (you'll need 12-15 inches of knee space depending on how tall your island is). Choosing a pantry closet means maybe a few inches longer than three feet to accommodate everything that needs to go there.
