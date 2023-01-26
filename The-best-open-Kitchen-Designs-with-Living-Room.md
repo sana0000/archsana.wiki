@@ -5,7 +5,7 @@ Open-floor plan homes and apartments continue to be popular, especially in new c
 
 There are usually many reasons to prefer an open layout. The dining area is usually adjacent to the kitchen, so the living room and kitchen are rarely placed next to each other. However, you may benefit from having it right next to your living area, especially if you like to multitask and entertain your guests.
 
-The open living room lets you see what's happening in the living area while you prepare your meal (or watch TV while you cook).
+The open living room lets you see what's happening in the [living area](https://www.arch2o.com/10-awkward-living-room-layout-ideas/) while you prepare your meal (or watch TV while you cook).
 
 open living room and kitchen painting ideas
 When deciding on colors for your open living room and kitchen, remember that you need to connect the two spaces so that they are not the same color. It should be able to match or complement the colors used in both the living room and kitchen. To find the right balance, carefully consider the big picture and create a cohesive design. Bring a little bit of each color from one room to the next for a balanced design flow.For more on the best kitchen colors, check out this page.
