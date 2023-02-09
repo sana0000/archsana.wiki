@@ -1,0 +1,3 @@
+Perhaps Ocean Drive Art Aeco is the first building that comes to mind when most people consider of [the most magnificent structures in Miami](https://www.arch2o.com/miami-architecture-handbook-17-must-see-places/). They would be correct, of course, but they would also be leaving out a tonne of other architecture that distinguishes Miami. The most beautiful structures in Miami can be found among the top Miami hotels, Miami museums, and Miami attractions beyond Ocean Drive. Many of these structures are significant historically (one is over 100 years old). However, some also provide our city with a useful service, like a spot to park or take a selfie. But in the end, these structures are just incredibly entertaining to look at, regardless of their context.
+
+
