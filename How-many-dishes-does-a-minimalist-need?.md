@@ -1,4 +1,4 @@
-The number of dishes[a minimalist needs](https://www.arch2o.com/minimalist-kitchen-ideas/) depends on personal taste and lifestyle. However, minimalists usually aim to simplify ownership, keeping only what they need and what they use regularly.
+The number of dishes [a minimalist needs](https://www.arch2o.com/minimalist-kitchen-ideas/) depends on personal taste and lifestyle. However, minimalists usually aim to simplify ownership, keeping only what they need and what they use regularly.
 
 As a general guide, minimalists might do well with this:
 
