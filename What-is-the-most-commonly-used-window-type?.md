@@ -1,0 +1,1 @@
+Double-hung is [the most common window style](https://www.arch2o.com/best-15-types-of-windows/). Double or single windows slide open along vertical tracks. The two types of windows look almost identical, the difference being that simple hanging windows only open in the lower half. 
