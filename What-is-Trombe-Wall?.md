@@ -1,0 +1,17 @@
+What is Trombe Wall?
+[trombe wall](https://www.arch2o.com/why-trombe-wall-is-the-absolute-lifesaver/) is a wall-building design that heats a space with solar radiation using basic building techniques and commonly used materials. Built on equator-facing walls, his Trombe Walls are completely passive and efficient, making them an attractive option for remote homes and off-grid buildings.
+
+The Trombe Wall is named after its designer, the French engineer Felix Trombe. Trombe took and improved upon the idea of ​​a thermal mass wall, an essentially thick wall heated by the sun (an idea born in the 1880s). He was able to increase heat gain by adding a layer of glass in front of the masonry walls, making the new Trombe walls a viable heat source for many buildings.
+
+How do Trombe walls work?
+The Trombe wall consists of a large fixed glazing layer attached to a south-facing wall in the northern hemisphere or a north-facing wall in the southern hemisphere. Inside the glass, the builder builds a close-fitting wall of brick or masonry, leaving an air gap of about 3/4 inch between the brick and the glass. The outside of the brick is usually painted a very dark color to better absorb the sunlight. In the cold winter, when the leaves have fallen from the trees and the sun is low, the heat of the sun hits the glass directly. The rays begin to heat the air trapped between the brick and glass. As the heat travels into a cooler room, the brick walls begin to absorb it and slowly release it into the room by radiation (similar to steam or hot water radiators).
+
+As heat enters the room, it begins to rise as the cool air in the room descends. As cold air falls, the trombe walls heat it up, creating a convective cycle that eventually produces uniform heat (if the room is small enough). The walls of Trombe are also designed with summer in mind. First, Trombe walls usually have eaves built into the eaves. The sun is high in the summer, so the overhang blocks most of the sun's rays. For heat build-up between glass and brick, vents at the top and bottom of the walls allow air movement. This means it can escape without absorbing too much.
+
+Advantages and disadvantages of Trombe walls
+Like any construction technique, trombe walls have their pros and cons. There are many things to consider such as efficiency, usability, layout and energy saving.
+
+Advantages of trombe walls
+For homes in the area where they can be used, Trombe walls can significantly reduce utility bills. Electric heaters can be switched off and stop emitting heat quickly, but Trombe walls trap and radiate heat for a long time. That said, Trombe's wand doesn't stop working just because the sun has set. Thermal energy is stored in the walls for hours and released again at night. Trombe walls also guarantee cozy warmth. As a passive solar heat source, the walls radiate heat into the room, creating convective cycles. Convection heats the room from top to bottom and heats the entire room evenly. And all this at no additional monthly charge.
+
+It is also beneficial for rooms that are too large to be adequately heated with Trombe walls. Trombe walls are useful to complement oil, gas or electric heating. This allows the heater to run less frequently, allowing the room to be heated more efficiently and reducing energy consumption. 
