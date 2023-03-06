@@ -1,0 +1,1 @@
+[surrealism](https://www.arch2o.com/surrealist-architecture-examples/)seeks to revolutionize the human experience. It balances what claims the power of the unconscious and dreams with a rational vision of life. Artists in this movement find magic and strange beauty in the unexpected and the eerie, the neglected and the unconventional.  
