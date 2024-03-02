@@ -1,8 +1,8 @@
 A Qari and a Hafiz are two different roles related to the Quran, each with its own specific focus and skill set:
 
 1. **Qari**:
-   - A Qari is someone who specializes in the recitation of the Quran with proper pronunciation, intonation, and adherence to the rules of Tajweed (the rules governing Quranic recitation).
-   - Qaris are known for their beautiful and melodious [https://quranblessing.com/courses/quran-recitation-online-course/](recitation of the Quran). They often have a deep understanding of Tajweed and are skilled at reciting Quranic verses in a clear and rhythmic manner.
+   - A Qari is someone who specializes in the [quran recitation](https://quranblessing.com/courses/quran-recitation-online-course/) with proper pronunciation, intonation, and adherence to the rules of Tajweed (the rules governing Quranic recitation).
+   - Qaris are known for their beautiful and melodious recitation of the Quran. They often have a deep understanding of Tajweed and are skilled at reciting Quranic verses in a clear and rhythmic manner.
    - Qaris may or may not have memorized the entire Quran (become a Hafiz), but they are highly proficient in reciting it accurately.
 
 2. **Hafiz**:
